@@ -1,5 +1,6 @@
 # 네비게이션 가드
 https://router.vuejs.org/kr/guide/advanced/navigation-guards.html#incomponent-guards 
 
-# https://router.vuejs.org/kr/guide/essentials/navigation.html
+# $route, $router
+https://router.vuejs.org/kr/guide/essentials/navigation.html
 
