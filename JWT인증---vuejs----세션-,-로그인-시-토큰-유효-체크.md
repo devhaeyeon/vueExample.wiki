@@ -20,7 +20,7 @@ http://blog.jeonghwan.net/2018/03/26/vue-authentication.html
 
 https://velopert.com/2350
 
-
+javascript
 https://github.com/kjur/jsrsasign
-
+https://medium.com/@rajaraodv/securing-react-redux-apps-with-jwt-tokens-fcfe81356ea0
 
