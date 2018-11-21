@@ -24,3 +24,4 @@ javascript
 https://github.com/kjur/jsrsasign
 https://medium.com/@rajaraodv/securing-react-redux-apps-with-jwt-tokens-fcfe81356ea0
 
+https://stackoverflow.com/questions/38552003/how-to-decode-jwt-token-in-javascript
