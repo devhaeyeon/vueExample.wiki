@@ -25,3 +25,5 @@ https://github.com/kjur/jsrsasign
 https://medium.com/@rajaraodv/securing-react-redux-apps-with-jwt-tokens-fcfe81356ea0
 
 https://stackoverflow.com/questions/38552003/how-to-decode-jwt-token-in-javascript
+
+https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage
