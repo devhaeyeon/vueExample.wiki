@@ -1,7 +1,7 @@
 https://kr.vuejs.org/v2/cookbook/adding-instance-properties.html
 
 => $ is a convention Vue uses for properties that are available to all instances. 
-$는 Vue가 모든 인스턴스로 사용할 수 있는 '속성'에 사용하는 컨벤션이다.
+$는 Vue가 모든 인스턴스로 사용할 수 있는 속성에 사용하는 컨벤션이다.
 
 ```javascript
 new Vue({
