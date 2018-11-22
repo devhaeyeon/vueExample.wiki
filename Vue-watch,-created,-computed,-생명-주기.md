@@ -49,6 +49,7 @@ created : 뷰 인스턴스 생성될때 한번 호출
 
 # computed
 https://kr.vuejs.org/v2/guide/computed.html
+https://kr.vuejs.org/v2/api/index.html#computed
 
 
 # 라우터, 동적 라우터 매칭
