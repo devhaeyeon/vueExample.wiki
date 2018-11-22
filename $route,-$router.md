@@ -4,3 +4,5 @@ https://router.vuejs.org/kr/guide/advanced/navigation-guards.html#incomponent-gu
 # $route, $router
 https://router.vuejs.org/kr/guide/essentials/navigation.html
 
+
+https://github.com/vuejs/vue-router/blob/dev/src/index.js
