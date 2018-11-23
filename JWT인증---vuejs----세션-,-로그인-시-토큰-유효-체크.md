@@ -1,5 +1,12 @@
 https://blog.martinwork.co.kr/vuejs/2018/09/16/vue-jwt-application.html
 
+http://blog.jeonghwan.net/2018/03/26/vue-authentication.html
+
+---
+
+
+https://blog.martinwork.co.kr/vuejs/2018/09/16/vue-jwt-application.html
+
 뷰 라우터나 리엑트 라우터를 통해서 어떤 라우팅으로 이동해야하는경우, session정보를 유지하기가..
 
 스테틱 페이지에서의 사용자 세션 처리와 동일 또는 유사하게 가려면 생각할게 좀 많음.
